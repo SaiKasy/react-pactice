@@ -1,4 +1,5 @@
 import { useContext } from "react";
+import "../customStyles.css";
 import { useNavigate } from "react-router-dom";
 import UseDet from "../context/useDet";
 
@@ -50,8 +51,8 @@ const Education = () => {
                 University<span className="text-red-500">* </span>:{" "}
               </label>
               <input
-                type="text"
-                className="md:w-fit lg:w-full bg-white"
+                 type="text"
+                 className="md:w-fit lg:w-full bg-white custom-input"
                 name="unversity"
                 onBlur={(e) => {
                   handleblur(e);
@@ -63,8 +64,8 @@ const Education = () => {
                 Institution<span className="text-red-500">* </span>:{" "}
               </label>
               <input
-                type="text"
-                className="md:w-fit lg:w-full bg-white"
+                 type="text"
+                 className="md:w-fit lg:w-full bg-white custom-input"
                 name="institution"
                 onBlur={(e) => {
                   handleblur(e);
@@ -76,8 +77,8 @@ const Education = () => {
                 Percentage<span className="text-red-500">* </span>:{" "}
               </label>
               <input
-                type="number"
-                className="md:w-fit lg:w-full bg-white"
+                 type="number"
+                 className="md:w-fit lg:w-full bg-white custom-input"
                 min="0"
                 max="100"
                 step="0.1"
@@ -93,9 +94,9 @@ const Education = () => {
                 Year of graduation<span className="text-red-500">* </span>:{" "}
               </label>
               <input
-                type="number"
-                className="md:w-fit lg:w-full bg-white"
-                name="yearOfGraduation"
+                 type="number"
+                 className="md:w-fit lg:w-full bg-white custom-input"
+                name="graduation"
                 min="1900"
                 max="2025"
                 onBlur={(e) => {
@@ -106,14 +107,14 @@ const Education = () => {
             </div>
             <input
               type="button"
-              className="absolute bottom-10 left-10"
+              className="absolute bottom-10 left-10 custom-btn"
               value="prev"
               onClick={handleRoute}
             />
             <input
               type="submit"
               value="submit"
-              className="absolute bottom-10 right-10"
+              className="absolute bottom-10 right-10 custom-btn"
               disabled={handleDisabled()}
             />
           </div>

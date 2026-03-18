@@ -50,7 +50,7 @@ function Personalform() {
               Full Name<span className="text-red-500">* </span>:{" "}
             </label>
             <input
-              className="md:w-fit lg:w-full bg-white"
+              className="md:w-fit lg:w-full bg-white custom-input"
               type="text"
               name="user"
               defaultValue={data.user}
@@ -66,7 +66,7 @@ function Personalform() {
               Mob.No<span className="text-red-500">* </span>:{" "}
             </label>
             <input
-              className="md:w-fit lg:w-full bg-white"
+              className="md:w-fit lg:w-full bg-white custom-input"
               type="tel"
               maxLength="10"
               pattern="[6-9][0-9]{9}"
@@ -86,7 +86,7 @@ function Personalform() {
               Date of Birth<span className="text-red-500">* </span>:{" "}
             </label>
             <input
-              className="md:w-fit lg:w-full bg-white"
+              className="md:w-fit lg:w-full bg-white custom-input"
               type="Date"
               name="dob"
               defaultValue={data.dob}
@@ -102,7 +102,7 @@ function Personalform() {
               Email<span className="text-red-500">* </span>:{" "}
             </label>
             <input
-              className="md:w-fit lg:w-full bg-white"
+              className="md:w-fit lg:w-full bg-white custom-input"
               type="email"
               name="mail"
               defaultValue={data.mail}
@@ -115,7 +115,7 @@ function Personalform() {
           </div>
 
           <input
-            className={`absolute bottom-10 right-10 p-3 bg-white ${handleDisabled() ? "hover: cursor-not-allowed" : ""}`}
+            className="absolute bottom-10 right-10 p-3 bg-white custom-btn"
             // type="submit"
             type="submit"
             value="Next"
